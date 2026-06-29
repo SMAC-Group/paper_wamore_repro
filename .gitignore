@@ -1,0 +1,6 @@
+# Large generated geospatial raster data
+case_study/**/relief*/**/*.tif
+case_study/**/relief*/**/*.tiff
+case_study/**/relief*/**/*.tif.*
+case_study/**/relief*/**/*.tiff.*
+case_study/case_study_extended/ETOPO_2022*_bed.tif
