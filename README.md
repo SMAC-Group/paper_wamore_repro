@@ -4,7 +4,7 @@ Companion repository for the numerical experiments and empirical analyses
 presented in the paper "Towards Open Science: Monitoring Crustal Deformations
 in North America".
 
-The repository contains the `R` scripts, `C++` helper functions, launch scripts, and
+The repository contains `R` scripts, `C++` helper functions, launch scripts, and
 saved outputs used to reproduce the simulation studies and case-study results.
 Most computations are organized as standalone `R` scripts, with computationally
 intensive routines implemented in `C++` and called from `R` through `Rcpp`.
@@ -69,21 +69,26 @@ subfolder corresponds to a specific simulation setting:
 
 - `simulation_studies/new_simu_wn_flicker_w_missing/` contains the files needed
   to reproduce the simulations with a white noise plus flicker noise model under
-  missing observations, together with the scripts used to plot the results.
+  missing observations, together with the scripts used to plot the results. It
+  also contains the code used to produce Figures 6, 7, and 8 of the paper.
 - `simulation_studies/new_simu_wn_matern_rw_w_missing/` contains the files
   needed to reproduce the simulations with a white noise, Matern, and random walk
   noise model under missing observations, together with the scripts used to plot
-  the results.
+  the results. It also contains the code used to produce Figures 2, 3, and 5 of
+  the paper.
 - `simulation_studies/new_simu_wn_pl_with_missing/` contains the files needed to
   reproduce the simulations with a white noise plus stationary power-law noise
   model under missing observations, together with the scripts used to plot the
-  results.
+  results. It also contains the code used to produce Figures 9, 10, and 11 of
+  the paper.
 - `simulation_studies/model_selection_simulation_wn_fl_rw/` contains the model
   selection simulation comparing the white noise plus flicker noise model with
-  the white noise, flicker noise, and random walk model.
+  the white noise, flicker noise, and random walk model. It also contains the
+  code used to produce Figure 12 of the paper.
 - `simulation_studies/emulation_study/` contains the emulation studies used to
   investigate the coverage of the confidence intervals produced by the method,
-  both with and without the model-selection step.
+  both with and without the model-selection step. It also contains the code used
+  to produce Figures 15 and 16 of the paper.
 
 ## Case study
 
@@ -98,12 +103,14 @@ The folder is organized as follows:
   paper. It analyzes the North American network using only the WAMORE estimator
   and the proposed model-selection procedure. It includes scripts to select the
   stations, analyze the selected time series, recombine the outputs, check the
-  results, and prepare the final case-study figures.
-- `case_study/plot_for_paper_feb_26/` contains scripts for elements of Figure 4
-  and the GIMP project used to produce Figure 4 of the paper.
+  results, and prepare the final case-study figures. It also provides the script
+  and GIMP project used to produce Figure 4 of the paper.
+- `case_study/plot_for_paper_feb_26/` contains scripts and the GIMP project used
+  to reproduce Figure 1 of the paper.
 - `case_study/case_study_extended/` contains an extended version of the case
   study. It includes a comparison with MLE on a subset of 300 stations, as well
-  as a larger WAMORE-only network analysis covering 6,313 stations worldwide.
+  as a larger WAMORE-only network analysis covering 6,313 stations worldwide. It
+  also contains the code used to produce Figures 13 and 14 of the paper.
 
 ## Source code
 
